@@ -229,7 +229,7 @@ function suggestedResaleAvg(t){
 }
 function buildMessage(t){
   var lines=[];
-  lines.push("Olá, Moda Atacado! Quero fazer um pedido no atacado:");
+  lines.push("Olá, Laércio Moda Atacado! Quero fazer um pedido no atacado:");
   lines.push("");
   var groups=bagGroups();
   Object.keys(groups).forEach(function(pid){

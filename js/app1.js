@@ -13,37 +13,37 @@ var PRODUCTS=[
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/55ef6a3a53bfd82b.webp"
    ],
    [
     "Azul Claro",
     "#7db8e8",
-    "assets/placeholder.svg"
+    "imagens/ddbbc4d589e0b41a.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/1b4c79b38fd739d5.webp"
    ],
    [
     "Verde",
     "#17452f",
-    "assets/placeholder.svg"
+    "imagens/9d49a517880defb3.webp"
    ],
    [
     "Vermelho",
     "#c0272d",
-    "assets/placeholder.svg"
+    "imagens/4122775dbd05449a.webp"
    ],
    [
     "Bege",
     "#d8c3a5",
-    "assets/placeholder.svg"
+    "imagens/8bd7f2598ec17d05.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/ea82df3532e0a240.webp"
    ]
   ],
   "sizes": [
@@ -67,27 +67,27 @@ var PRODUCTS=[
    [
     "Verde",
     "#177245",
-    "assets/placeholder.svg"
+    "imagens/e8cade9575448fce.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/52fc5cf8153e584f.webp"
    ],
    [
     "Bege",
     "#c4a581",
-    "assets/placeholder.svg"
+    "imagens/ca8f9ede36246323.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/e9297af292e6e467.webp"
    ],
    [
     "Vermelho",
     "#c0272d",
-    "assets/placeholder.svg"
+    "imagens/16b0f7b3a4c9f938.webp"
    ]
   ],
   "sizes": [
@@ -111,27 +111,27 @@ var PRODUCTS=[
    [
     "Cinza Escuro",
     "#6f7378",
-    "assets/placeholder.svg"
+    "imagens/275c862141ca83b4.webp"
    ],
    [
     "Cinza Claro",
     "#d8d8d8",
-    "assets/placeholder.svg"
+    "imagens/fb36fbb8edd839fb.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/ccd9dbba9709bbdb.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/1650d3544af5bde1.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/7804e8cf2ea4f834.webp"
    ]
   ],
   "sizes": [
@@ -155,22 +155,22 @@ var PRODUCTS=[
    [
     "Bege",
     "#c4b294",
-    "assets/placeholder.svg"
+    "imagens/4ded7b1a77e95445.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/1a0e6cb5ac5218be.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/dcc2fb3b061bca4a.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/c8c8074a7b71ccc8.webp"
    ]
   ],
   "sizes": [
@@ -194,22 +194,22 @@ var PRODUCTS=[
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/d6b6ff9ebb63fc2a.webp"
    ],
    [
     "Verde Petróleo",
     "#14555c",
-    "assets/placeholder.svg"
+    "imagens/3cdd8c1f82984bf3.webp"
    ],
    [
     "Grafite",
     "#4a4d52",
-    "assets/placeholder.svg"
+    "imagens/9d09b49ab45f599a.webp"
    ],
    [
     "Marrom",
     "#6b4630",
-    "assets/placeholder.svg"
+    "imagens/4870c1240bb67f45.webp"
    ]
   ],
   "sizes": [
@@ -233,27 +233,27 @@ var PRODUCTS=[
    [
     "Bege",
     "#d8c3a5",
-    "assets/placeholder.svg"
+    "imagens/f672b44efcf44fcc.webp"
    ],
    [
     "Verde",
     "#17594f",
-    "assets/placeholder.svg"
+    "imagens/a855dee6e0513aee.webp"
    ],
    [
     "Mostarda",
     "#c07a24",
-    "assets/placeholder.svg"
+    "imagens/52cdbe8229279a5c.webp"
    ],
    [
     "Vermelho",
     "#b51f24",
-    "assets/placeholder.svg"
+    "imagens/c21f9084b2d57312.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/422ff17be7fb13fe.webp"
    ]
   ],
   "sizes": [
@@ -277,22 +277,22 @@ var PRODUCTS=[
    [
     "Vermelho",
     "#b51f24",
-    "assets/placeholder.svg"
+    "imagens/6a9e4ba63512cc43.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/b2146633421eb55c.webp"
    ],
    [
     "Verde Oliva",
     "#68713a",
-    "assets/placeholder.svg"
+    "imagens/52c4d360ab943c2b.webp"
    ],
    [
     "Bege",
     "#d8c3a5",
-    "assets/placeholder.svg"
+    "imagens/cc67d8238c7032e3.webp"
    ]
   ],
   "sizes": [
@@ -316,27 +316,27 @@ var PRODUCTS=[
    [
     "Azul Claro",
     "#8fc1e8",
-    "assets/placeholder.svg"
+    "imagens/9cdc9c0e3dfeb059.webp"
    ],
    [
     "Bege",
     "#c4a581",
-    "assets/placeholder.svg"
+    "imagens/5e9c924d6890ae32.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/79d06249b438d664.webp"
    ],
    [
     "Vinho",
     "#6e1420",
-    "assets/placeholder.svg"
+    "imagens/82873e60f68c6988.webp"
    ],
    [
     "Verde",
     "#17452f",
-    "assets/placeholder.svg"
+    "imagens/1324c702f0f40a65.webp"
    ]
   ],
   "sizes": [
@@ -360,27 +360,27 @@ var PRODUCTS=[
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/d73a29cba3274e9d.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/e0a0f78a61ff1654.webp"
    ],
    [
     "Vermelho",
     "#c0272d",
-    "assets/placeholder.svg"
+    "imagens/e6fa5f99969cf962.webp"
    ],
    [
     "Verde",
     "#14555c",
-    "assets/placeholder.svg"
+    "imagens/760a32c465f57256.webp"
    ],
    [
     "Bege",
     "#c4a581",
-    "assets/placeholder.svg"
+    "imagens/736d55f5262c03c4.webp"
    ]
   ],
   "sizes": [
@@ -404,27 +404,27 @@ var PRODUCTS=[
    [
     "Verde",
     "#3d6b35",
-    "assets/placeholder.svg"
+    "imagens/15a87e56cdffa16e.webp"
    ],
    [
     "Vermelho",
     "#c0272d",
-    "assets/placeholder.svg"
+    "imagens/1203b821679f326a.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/531ede6d6a4fde59.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/16b3290f6cd899ac.webp"
    ],
    [
     "Marinho",
     "#26385c",
-    "assets/placeholder.svg"
+    "imagens/c9b6a96f60ea5e10.webp"
    ]
   ],
   "sizes": [
@@ -448,32 +448,32 @@ var PRODUCTS=[
    [
     "Azul Claro",
     "#a9d3ee",
-    "assets/placeholder.svg"
+    "imagens/2cb5a6961d015e4c.webp"
    ],
    [
     "Grafite",
     "#4a4d52",
-    "assets/placeholder.svg"
+    "imagens/132235636f64fe2a.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/7a4f86c5462d2772.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/17573b298be8d75b.webp"
    ],
    [
     "Vermelho",
     "#b51f24",
-    "assets/placeholder.svg"
+    "imagens/3ce1d01a6dbfd8b0.webp"
    ],
    [
     "Azul Royal",
     "#1746b8",
-    "assets/placeholder.svg"
+    "imagens/7a4f86c5462d2772.webp"
    ]
   ],
   "sizes": [
@@ -497,22 +497,22 @@ var PRODUCTS=[
    [
     "Bege",
     "#cbb693",
-    "assets/placeholder.svg"
+    "imagens/034e55d0f3898e8c.webp"
    ],
    [
     "Verde",
     "#24483a",
-    "assets/placeholder.svg"
+    "imagens/7831242fa2e7f29f.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/efc7c6050ffcd67a.webp"
    ],
    [
     "Cinza",
     "#77787c",
-    "assets/placeholder.svg"
+    "imagens/56faedf8842e81e4.webp"
    ]
   ],
   "sizes": [
@@ -536,27 +536,27 @@ var PRODUCTS=[
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/9999d7b2fd4dde9f.webp"
    ],
    [
     "Bege",
     "#d8c3a5",
-    "assets/placeholder.svg"
+    "imagens/e04bfd71e2d86254.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/59810048e1a72fd7.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/621d3ed4d4a368d8.webp"
    ],
    [
     "Azul Claro",
     "#8fc1e8",
-    "assets/placeholder.svg"
+    "imagens/97156bf62e170c72.webp"
    ]
   ],
   "sizes": [
@@ -580,27 +580,27 @@ var PRODUCTS=[
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/a69e2fa3d4dc2d37.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/8f902d8c48ae2b2b.webp"
    ],
    [
     "Verde",
     "#177245",
-    "assets/placeholder.svg"
+    "imagens/7534acfb69579a48.webp"
    ],
    [
     "Vermelho",
     "#b51f24",
-    "assets/placeholder.svg"
+    "imagens/049502a24dc4cfba.webp"
    ],
    [
     "Azul Claro",
     "#8fc1e8",
-    "assets/placeholder.svg"
+    "imagens/cc95fd007d540e00.webp"
    ]
   ],
   "sizes": [
@@ -624,22 +624,22 @@ var PRODUCTS=[
    [
     "Grafite",
     "#4a4d52",
-    "assets/placeholder.svg"
+    "imagens/0e3c5b7f2e63ba1f.webp"
    ],
    [
     "Cinza Escuro",
     "#34373c",
-    "assets/placeholder.svg"
+    "imagens/f06537b9adbe7b82.webp"
    ],
    [
     "Azul",
     "#315f96",
-    "assets/placeholder.svg"
+    "imagens/9dbe0d66cbe0b310.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/b7ecf36522ef990b.webp"
    ]
   ],
   "sizes": [
@@ -664,17 +664,17 @@ var PRODUCTS=[
    [
     "Grafite",
     "#4a4d52",
-    "assets/placeholder.svg"
+    "imagens/f95006dd698635bd.webp"
    ],
    [
     "Marinho",
     "#26385c",
-    "assets/placeholder.svg"
+    "imagens/3fff2c5086d83d34.webp"
    ],
    [
     "Azul",
     "#315f96",
-    "assets/placeholder.svg"
+    "imagens/55da4e4f6c21799e.webp"
    ]
   ],
   "sizes": [
@@ -699,22 +699,22 @@ var PRODUCTS=[
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/2fa7b05ccfb30e64.webp"
    ],
    [
     "Azul Escuro",
     "#274b7a",
-    "assets/placeholder.svg"
+    "imagens/c299b02ab9dfb28e.webp"
    ],
    [
     "Azul Médio",
     "#4d719e",
-    "assets/placeholder.svg"
+    "imagens/a2ab299fed7ef17e.webp"
    ],
    [
     "Cinza",
     "#77787c",
-    "assets/placeholder.svg"
+    "imagens/2e704c36c1cc57ac.webp"
    ]
   ],
   "sizes": [
@@ -739,27 +739,27 @@ var PRODUCTS=[
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/eec605a2fca79227.webp"
    ],
    [
     "Bege",
     "#c4b294",
-    "assets/placeholder.svg"
+    "imagens/329a81d17b71542d.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/a45f7245c8689864.webp"
    ],
    [
     "Off-white",
     "#e8e0cf",
-    "assets/placeholder.svg"
+    "imagens/8931b6e6584e09d4.webp"
    ],
    [
     "Caqui",
     "#b3a58c",
-    "assets/placeholder.svg"
+    "imagens/158f086cfcc1790c.webp"
    ]
   ],
   "sizes": [
@@ -784,22 +784,22 @@ var PRODUCTS=[
    [
     "Terracota",
     "#a85b35",
-    "assets/placeholder.svg"
+    "imagens/684efbd29d2ba2fc.webp"
    ],
    [
     "Azul Claro",
     "#a9c7dd",
-    "assets/placeholder.svg"
+    "imagens/630d6126b43ce6b2.webp"
    ],
    [
     "Caqui",
     "#b3a06f",
-    "assets/placeholder.svg"
+    "imagens/cdc28d41b18a875e.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/46c3f1c3e0c4fa56.webp"
    ]
   ],
   "sizes": [
@@ -823,17 +823,17 @@ var PRODUCTS=[
    [
     "Caqui",
     "#b49b72",
-    "assets/placeholder.svg"
+    "imagens/44180e581b92fe7e.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/eec6d1d2343388bc.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/2d93b46a15ff0df5.webp"
    ]
   ],
   "sizes": [
@@ -857,22 +857,22 @@ var PRODUCTS=[
    [
     "Azul Claro",
     "#8fb0cf",
-    "assets/placeholder.svg"
+    "imagens/462b269ae99cf5c0.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/96a47672c2d5b8bc.webp"
    ],
    [
     "Azul Médio",
     "#4d719e",
-    "assets/placeholder.svg"
+    "imagens/7e34024b9b83f8c4.webp"
    ],
    [
     "Marinho",
     "#26385c",
-    "assets/placeholder.svg"
+    "imagens/43565e6910651b5a.webp"
    ]
   ],
   "sizes": [
@@ -896,27 +896,27 @@ var PRODUCTS=[
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/e7eae5ccdaeda99c.webp"
    ],
    [
     "Verde",
     "#687c6a",
-    "assets/placeholder.svg"
+    "imagens/252cd36a0402c478.webp"
    ],
    [
     "Marrom",
     "#7a4b2c",
-    "assets/placeholder.svg"
+    "imagens/242fc86fa0c77ce1.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/db630888ed7a0de4.webp"
    ],
    [
     "Azul Claro",
     "#a9c7dd",
-    "assets/placeholder.svg"
+    "imagens/30aaf51b9ac5dc2c.webp"
    ]
   ],
   "sizes": [
@@ -940,32 +940,32 @@ var PRODUCTS=[
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/eee1aebb75a5414e.webp"
    ],
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/d74115bf0a40f852.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/91be4572032c5562.webp"
    ],
    [
     "Azul",
     "#1746b8",
-    "assets/placeholder.svg"
+    "imagens/47a50428539030d9.webp"
    ],
    [
     "Vermelho",
     "#c0272d",
-    "assets/placeholder.svg"
+    "imagens/2de03c5ef947efa4.webp"
    ],
    [
     "Grafite",
     "#4a4d52",
-    "assets/placeholder.svg"
+    "imagens/29ffa2d1651578a6.webp"
    ]
   ],
   "sizes": [
@@ -988,27 +988,27 @@ var PRODUCTS=[
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/6214031b9377ca19.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/b4e8c9be8ea3506c.webp"
    ],
    [
     "Mostarda",
     "#c07a24",
-    "assets/placeholder.svg"
+    "imagens/8f4601cabcf24215.webp"
    ],
    [
     "Bege",
     "#cbb693",
-    "assets/placeholder.svg"
+    "imagens/1c2d195bca960bc3.webp"
    ],
    [
     "Verde",
     "#315c3a",
-    "assets/placeholder.svg"
+    "imagens/6ca4880f4698eb66.webp"
    ]
   ],
   "sizes": [
@@ -1029,32 +1029,32 @@ var PRODUCTS=[
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/20563ba3706c6f02.webp"
    ],
    [
     "Azul",
     "#2f6fb4",
-    "assets/placeholder.svg"
+    "imagens/ef56fde73ef7b538.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/fea693631737c0b1.webp"
    ],
    [
     "Bege",
     "#cbb693",
-    "assets/placeholder.svg"
+    "imagens/cd526feb0d8a760c.webp"
    ],
    [
     "Verde",
     "#1e7a45",
-    "assets/placeholder.svg"
+    "imagens/79ebee1247856cdc.webp"
    ],
    [
     "Vermelho",
     "#b51f24",
-    "assets/placeholder.svg"
+    "imagens/d34594a39c3bd39f.webp"
    ]
   ],
   "sizes": [
@@ -1075,32 +1075,32 @@ var PRODUCTS=[
    [
     "Preto",
     "#1d1d1f",
-    "assets/placeholder.svg"
+    "imagens/1311b75388e5af57.webp"
    ],
    [
     "Cinza",
     "#9a9a9c",
-    "assets/placeholder.svg"
+    "imagens/e004a7195d75d5a1.webp"
    ],
    [
     "Marrom",
     "#5d3b28",
-    "assets/placeholder.svg"
+    "imagens/eb3a2182ad39dae7.webp"
    ],
    [
     "Branco",
     "#f2f0ea",
-    "assets/placeholder.svg"
+    "imagens/158ce1b0d9aa9ace.webp"
    ],
    [
     "Marinho",
     "#24304d",
-    "assets/placeholder.svg"
+    "imagens/68e00b72c66c3805.webp"
    ],
    [
     "Bege",
     "#b49b72",
-    "assets/placeholder.svg"
+    "imagens/34177b098c2f843d.webp"
    ]
   ],
   "sizes": [

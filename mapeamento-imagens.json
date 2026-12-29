@@ -1,0 +1,987 @@
+{
+  "produtos": [
+    {
+      "id": "polo-luxo",
+      "produto": "Polo Luxo",
+      "categoria": "Polos",
+      "preco": 55.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/55ef6a3a53bfd82b.webp"
+        },
+        {
+          "cor": "Azul Claro",
+          "hex": "#7db8e8",
+          "imagem": "imagens/ddbbc4d589e0b41a.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/1b4c79b38fd739d5.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#17452f",
+          "imagem": "imagens/9d49a517880defb3.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#c0272d",
+          "imagem": "imagens/4122775dbd05449a.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#d8c3a5",
+          "imagem": "imagens/8bd7f2598ec17d05.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/ea82df3532e0a240.webp"
+        }
+      ]
+    },
+    {
+      "id": "polo-basica",
+      "produto": "Polo Básica",
+      "categoria": "Polos",
+      "preco": 26.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Verde",
+          "hex": "#177245",
+          "imagem": "imagens/e8cade9575448fce.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/52fc5cf8153e584f.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#c4a581",
+          "imagem": "imagens/ca8f9ede36246323.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/e9297af292e6e467.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#c0272d",
+          "imagem": "imagens/16b0f7b3a4c9f938.webp"
+        }
+      ]
+    },
+    {
+      "id": "polo-tecnologia",
+      "produto": "Polo Tecnologia",
+      "categoria": "Polos",
+      "preco": 65.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Cinza Escuro",
+          "hex": "#6f7378",
+          "imagem": "imagens/275c862141ca83b4.webp"
+        },
+        {
+          "cor": "Cinza Claro",
+          "hex": "#d8d8d8",
+          "imagem": "imagens/fb36fbb8edd839fb.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/ccd9dbba9709bbdb.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/1650d3544af5bde1.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/7804e8cf2ea4f834.webp"
+        }
+      ]
+    },
+    {
+      "id": "polo-texturizada",
+      "produto": "Polo Texturizada",
+      "categoria": "Polos",
+      "preco": 42.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Bege",
+          "hex": "#c4b294",
+          "imagem": "imagens/4ded7b1a77e95445.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/1a0e6cb5ac5218be.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/dcc2fb3b061bca4a.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/c8c8074a7b71ccc8.webp"
+        }
+      ]
+    },
+    {
+      "id": "camisa-polo-trico",
+      "produto": "Camisa Polo Tricô",
+      "categoria": "Polos",
+      "preco": 40.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/d6b6ff9ebb63fc2a.webp"
+        },
+        {
+          "cor": "Verde Petróleo",
+          "hex": "#14555c",
+          "imagem": "imagens/3cdd8c1f82984bf3.webp"
+        },
+        {
+          "cor": "Grafite",
+          "hex": "#4a4d52",
+          "imagem": "imagens/9d09b49ab45f599a.webp"
+        },
+        {
+          "cor": "Marrom",
+          "hex": "#6b4630",
+          "imagem": "imagens/4870c1240bb67f45.webp"
+        }
+      ]
+    },
+    {
+      "id": "camisa-algodao-30-1",
+      "produto": "Camisa Algodão 30.1",
+      "categoria": "Camisetas",
+      "preco": 18.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Bege",
+          "hex": "#d8c3a5",
+          "imagem": "imagens/f672b44efcf44fcc.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#17594f",
+          "imagem": "imagens/a855dee6e0513aee.webp"
+        },
+        {
+          "cor": "Mostarda",
+          "hex": "#c07a24",
+          "imagem": "imagens/52cdbe8229279a5c.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#b51f24",
+          "imagem": "imagens/c21f9084b2d57312.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/422ff17be7fb13fe.webp"
+        }
+      ]
+    },
+    {
+      "id": "peruana-40-1",
+      "produto": "Peruana 40.1",
+      "categoria": "Camisetas",
+      "preco": 36.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Vermelho",
+          "hex": "#b51f24",
+          "imagem": "imagens/6a9e4ba63512cc43.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/b2146633421eb55c.webp"
+        },
+        {
+          "cor": "Verde Oliva",
+          "hex": "#68713a",
+          "imagem": "imagens/52c4d360ab943c2b.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#d8c3a5",
+          "imagem": "imagens/cc67d8238c7032e3.webp"
+        }
+      ]
+    },
+    {
+      "id": "camisa-texturizada",
+      "produto": "Camisa Texturizada",
+      "categoria": "Camisetas",
+      "preco": 30.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Azul Claro",
+          "hex": "#8fc1e8",
+          "imagem": "imagens/9cdc9c0e3dfeb059.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#c4a581",
+          "imagem": "imagens/5e9c924d6890ae32.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/79d06249b438d664.webp"
+        },
+        {
+          "cor": "Vinho",
+          "hex": "#6e1420",
+          "imagem": "imagens/82873e60f68c6988.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#17452f",
+          "imagem": "imagens/1324c702f0f40a65.webp"
+        }
+      ]
+    },
+    {
+      "id": "oversized-30-1-premium",
+      "produto": "Oversized 30.1 Premium",
+      "categoria": "Camisetas",
+      "preco": 33.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/d73a29cba3274e9d.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/e0a0f78a61ff1654.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#c0272d",
+          "imagem": "imagens/e6fa5f99969cf962.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#14555c",
+          "imagem": "imagens/760a32c465f57256.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#c4a581",
+          "imagem": "imagens/736d55f5262c03c4.webp"
+        }
+      ]
+    },
+    {
+      "id": "camisa-jersey",
+      "produto": "Camisa Jersey",
+      "categoria": "Camisetas",
+      "preco": 52.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Verde",
+          "hex": "#3d6b35",
+          "imagem": "imagens/15a87e56cdffa16e.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#c0272d",
+          "imagem": "imagens/1203b821679f326a.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/531ede6d6a4fde59.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/16b3290f6cd899ac.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#26385c",
+          "imagem": "imagens/c9b6a96f60ea5e10.webp"
+        }
+      ]
+    },
+    {
+      "id": "conjunto-dri-fit",
+      "produto": "Conjunto Dri Fit",
+      "categoria": "Dri Fit & Conjuntos",
+      "preco": 38.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Azul Claro",
+          "hex": "#a9d3ee",
+          "imagem": "imagens/2cb5a6961d015e4c.webp"
+        },
+        {
+          "cor": "Grafite",
+          "hex": "#4a4d52",
+          "imagem": "imagens/132235636f64fe2a.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/7a4f86c5462d2772.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/17573b298be8d75b.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#b51f24",
+          "imagem": "imagens/3ce1d01a6dbfd8b0.webp"
+        },
+        {
+          "cor": "Azul Royal",
+          "hex": "#1746b8",
+          "imagem": "imagens/7a4f86c5462d2772.webp"
+        }
+      ]
+    },
+    {
+      "id": "camisa-longa-dri-fit",
+      "produto": "Camisa Longa Dri Fit",
+      "categoria": "Dri Fit & Conjuntos",
+      "preco": 45.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Bege",
+          "hex": "#cbb693",
+          "imagem": "imagens/034e55d0f3898e8c.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#24483a",
+          "imagem": "imagens/7831242fa2e7f29f.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/efc7c6050ffcd67a.webp"
+        },
+        {
+          "cor": "Cinza",
+          "hex": "#77787c",
+          "imagem": "imagens/56faedf8842e81e4.webp"
+        }
+      ]
+    },
+    {
+      "id": "short-dri-fit",
+      "produto": "Short Dri Fit",
+      "categoria": "Dri Fit & Conjuntos",
+      "preco": 39.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/9999d7b2fd4dde9f.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#d8c3a5",
+          "imagem": "imagens/e04bfd71e2d86254.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/59810048e1a72fd7.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/621d3ed4d4a368d8.webp"
+        },
+        {
+          "cor": "Azul Claro",
+          "hex": "#8fc1e8",
+          "imagem": "imagens/97156bf62e170c72.webp"
+        }
+      ]
+    },
+    {
+      "id": "tailandesa-time",
+      "produto": "Tailandesa Time",
+      "categoria": "Times",
+      "preco": 65.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/a69e2fa3d4dc2d37.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/8f902d8c48ae2b2b.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#177245",
+          "imagem": "imagens/7534acfb69579a48.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#b51f24",
+          "imagem": "imagens/049502a24dc4cfba.webp"
+        },
+        {
+          "cor": "Azul Claro",
+          "hex": "#8fc1e8",
+          "imagem": "imagens/cc95fd007d540e00.webp"
+        }
+      ]
+    },
+    {
+      "id": "calca-jeans",
+      "produto": "Calça Jeans",
+      "categoria": "Calças",
+      "preco": 42.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "cores": [
+        {
+          "cor": "Grafite",
+          "hex": "#4a4d52",
+          "imagem": "imagens/0e3c5b7f2e63ba1f.webp"
+        },
+        {
+          "cor": "Cinza Escuro",
+          "hex": "#34373c",
+          "imagem": "imagens/f06537b9adbe7b82.webp"
+        },
+        {
+          "cor": "Azul",
+          "hex": "#315f96",
+          "imagem": "imagens/9dbe0d66cbe0b310.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/b7ecf36522ef990b.webp"
+        }
+      ]
+    },
+    {
+      "id": "calca-premium",
+      "produto": "Calça Premium",
+      "categoria": "Calças",
+      "preco": 75.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "cores": [
+        {
+          "cor": "Grafite",
+          "hex": "#4a4d52",
+          "imagem": "imagens/f95006dd698635bd.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#26385c",
+          "imagem": "imagens/3fff2c5086d83d34.webp"
+        },
+        {
+          "cor": "Azul",
+          "hex": "#315f96",
+          "imagem": "imagens/55da4e4f6c21799e.webp"
+        }
+      ]
+    },
+    {
+      "id": "calca-jogador",
+      "produto": "Calça Jogador",
+      "categoria": "Calças",
+      "preco": 70.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "cores": [
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/2fa7b05ccfb30e64.webp"
+        },
+        {
+          "cor": "Azul Escuro",
+          "hex": "#274b7a",
+          "imagem": "imagens/c299b02ab9dfb28e.webp"
+        },
+        {
+          "cor": "Azul Médio",
+          "hex": "#4d719e",
+          "imagem": "imagens/a2ab299fed7ef17e.webp"
+        },
+        {
+          "cor": "Cinza",
+          "hex": "#77787c",
+          "imagem": "imagens/2e704c36c1cc57ac.webp"
+        }
+      ]
+    },
+    {
+      "id": "calca-sport-fino",
+      "produto": "Calça Sport Fino",
+      "categoria": "Calças",
+      "preco": 55.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "cores": [
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/eec605a2fca79227.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#c4b294",
+          "imagem": "imagens/329a81d17b71542d.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/a45f7245c8689864.webp"
+        },
+        {
+          "cor": "Off-white",
+          "hex": "#e8e0cf",
+          "imagem": "imagens/8931b6e6584e09d4.webp"
+        },
+        {
+          "cor": "Caqui",
+          "hex": "#b3a58c",
+          "imagem": "imagens/158f086cfcc1790c.webp"
+        }
+      ]
+    },
+    {
+      "id": "bermuda-brim",
+      "produto": "Bermuda Brim",
+      "categoria": "Bermudas & Shorts",
+      "preco": 38.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "cores": [
+        {
+          "cor": "Terracota",
+          "hex": "#a85b35",
+          "imagem": "imagens/684efbd29d2ba2fc.webp"
+        },
+        {
+          "cor": "Azul Claro",
+          "hex": "#a9c7dd",
+          "imagem": "imagens/630d6126b43ce6b2.webp"
+        },
+        {
+          "cor": "Caqui",
+          "hex": "#b3a06f",
+          "imagem": "imagens/cdc28d41b18a875e.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/46c3f1c3e0c4fa56.webp"
+        }
+      ]
+    },
+    {
+      "id": "bermuda-cargo",
+      "produto": "Bermuda Cargo",
+      "categoria": "Bermudas & Shorts",
+      "preco": 60.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "cores": [
+        {
+          "cor": "Caqui",
+          "hex": "#b49b72",
+          "imagem": "imagens/44180e581b92fe7e.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/eec6d1d2343388bc.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/2d93b46a15ff0df5.webp"
+        }
+      ]
+    },
+    {
+      "id": "bermuda-jeans",
+      "produto": "Bermuda Jeans",
+      "categoria": "Bermudas & Shorts",
+      "preco": 37.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "cores": [
+        {
+          "cor": "Azul Claro",
+          "hex": "#8fb0cf",
+          "imagem": "imagens/462b269ae99cf5c0.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/96a47672c2d5b8bc.webp"
+        },
+        {
+          "cor": "Azul Médio",
+          "hex": "#4d719e",
+          "imagem": "imagens/7e34024b9b83f8c4.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#26385c",
+          "imagem": "imagens/43565e6910651b5a.webp"
+        }
+      ]
+    },
+    {
+      "id": "short-sarja",
+      "produto": "Short Sarja",
+      "categoria": "Bermudas & Shorts",
+      "preco": 37.0,
+      "tamanhos": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "cores": [
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/e7eae5ccdaeda99c.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#687c6a",
+          "imagem": "imagens/252cd36a0402c478.webp"
+        },
+        {
+          "cor": "Marrom",
+          "hex": "#7a4b2c",
+          "imagem": "imagens/242fc86fa0c77ce1.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/db630888ed7a0de4.webp"
+        },
+        {
+          "cor": "Azul Claro",
+          "hex": "#a9c7dd",
+          "imagem": "imagens/30aaf51b9ac5dc2c.webp"
+        }
+      ]
+    },
+    {
+      "id": "short-premium",
+      "produto": "Short Premium",
+      "categoria": "Bermudas & Shorts",
+      "preco": 39.0,
+      "tamanhos": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/eee1aebb75a5414e.webp"
+        },
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/d74115bf0a40f852.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/91be4572032c5562.webp"
+        },
+        {
+          "cor": "Azul",
+          "hex": "#1746b8",
+          "imagem": "imagens/47a50428539030d9.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#c0272d",
+          "imagem": "imagens/2de03c5ef947efa4.webp"
+        },
+        {
+          "cor": "Grafite",
+          "hex": "#4a4d52",
+          "imagem": "imagens/29ffa2d1651578a6.webp"
+        }
+      ]
+    },
+    {
+      "id": "bone",
+      "produto": "Boné",
+      "categoria": "Bonés",
+      "preco": 20.0,
+      "tamanhos": [
+        "Único"
+      ],
+      "cores": [
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/6214031b9377ca19.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/b4e8c9be8ea3506c.webp"
+        },
+        {
+          "cor": "Mostarda",
+          "hex": "#c07a24",
+          "imagem": "imagens/8f4601cabcf24215.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#cbb693",
+          "imagem": "imagens/1c2d195bca960bc3.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#315c3a",
+          "imagem": "imagens/6ca4880f4698eb66.webp"
+        }
+      ]
+    },
+    {
+      "id": "bone-premium",
+      "produto": "Boné Premium",
+      "categoria": "Bonés",
+      "preco": 32.0,
+      "tamanhos": [
+        "Único"
+      ],
+      "cores": [
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/20563ba3706c6f02.webp"
+        },
+        {
+          "cor": "Azul",
+          "hex": "#2f6fb4",
+          "imagem": "imagens/ef56fde73ef7b538.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/fea693631737c0b1.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#cbb693",
+          "imagem": "imagens/cd526feb0d8a760c.webp"
+        },
+        {
+          "cor": "Verde",
+          "hex": "#1e7a45",
+          "imagem": "imagens/79ebee1247856cdc.webp"
+        },
+        {
+          "cor": "Vermelho",
+          "hex": "#b51f24",
+          "imagem": "imagens/d34594a39c3bd39f.webp"
+        }
+      ]
+    },
+    {
+      "id": "sueter",
+      "produto": "Suéter",
+      "categoria": "Inverno",
+      "preco": 35.0,
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "cores": [
+        {
+          "cor": "Preto",
+          "hex": "#1d1d1f",
+          "imagem": "imagens/1311b75388e5af57.webp"
+        },
+        {
+          "cor": "Cinza",
+          "hex": "#9a9a9c",
+          "imagem": "imagens/e004a7195d75d5a1.webp"
+        },
+        {
+          "cor": "Marrom",
+          "hex": "#5d3b28",
+          "imagem": "imagens/eb3a2182ad39dae7.webp"
+        },
+        {
+          "cor": "Branco",
+          "hex": "#f2f0ea",
+          "imagem": "imagens/158ce1b0d9aa9ace.webp"
+        },
+        {
+          "cor": "Marinho",
+          "hex": "#24304d",
+          "imagem": "imagens/68e00b72c66c3805.webp"
+        },
+        {
+          "cor": "Bege",
+          "hex": "#b49b72",
+          "imagem": "imagens/34177b098c2f843d.webp"
+        }
+      ]
+    }
+  ],
+  "total_produtos": 26,
+  "total_variacoes_cor": 124
+}
