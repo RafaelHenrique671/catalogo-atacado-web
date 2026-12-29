@@ -16,4 +16,5 @@ HTML, CSS e JavaScript puro, deploy estático na Vercel (`vercel.json`).
 ## Como rodar
 Sirva a pasta com qualquer servidor estático (`npx serve .`).
 
-> Na versão de portfólio, as fotos reais dos produtos foram removidas (podem conter marcas de terceiros) e substituídas por `assets/placeholder.svg`.
+## Imagens
+A pasta `imagens/` contém as 123 fotos de produtos utilizadas no aplicativo (WebP otimizado).
