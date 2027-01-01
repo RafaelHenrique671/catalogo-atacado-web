@@ -8,7 +8,7 @@ var PRODUCTS=[
   "price": 69.90,
   "def": "Marinho",
   "desc": "Polo de presença para vitrine, com cores selecionadas e modelagem refinada. (Item demonstrativo)",
-  "kw": "polo luxo premium",
+  "kw": "polo elegance premium",
   "colors": [
    [
     "Marinho",
@@ -1197,7 +1197,7 @@ function cardHTML(p,idx){
   var catShort=p.catLabel.replace(" & Conjuntos","").replace(" & Shorts","");
   return '<article class="card reveal'+(inbag?" has-bag":"")+'" style="--rd:'+((idx%4)*0.06)+'s" data-card="'+p.id+'" data-cat="'+p.cat+'" data-search="'+esc(norm(p.name+" "+p.catLabel+" "+p.desc+" "+p.kw))+'">'
     +'<div class="card-media" data-open="'+p.id+'" role="button" tabindex="0" aria-label="Abrir '+esc(p.name)+'">'
-    +'<img class="ph on" src="'+variant(p,cardColor[p.id])+'" alt="'+esc(p.name)+' '+esc(cardColor[p.id])+' — foto real do catálogo da loja" loading="lazy" decoding="async">'
+    +'<img class="ph on" src="'+variant(p,cardColor[p.id])+'" alt="'+esc(p.name)+' '+esc(cardColor[p.id])+' — modelo demonstrativo" loading="lazy" decoding="async">'
     +'<img class="ph" alt="" aria-hidden="true" loading="lazy" decoding="async">'
     +'<span class="card-inbag'+(inbag?" show":"")+'" data-inbag="'+p.id+'">'+inbag+' na sacola</span></div>'
     +'<div class="card-body">'
@@ -1226,7 +1226,7 @@ function setCardColor(pid,color){
   var p=prod(pid);cardColor[pid]=color;
   var card=document.querySelector('[data-card="'+pid+'"]');
   if(card){
-    crossfade(card.querySelector(".card-media"),variant(p,color),p.name+" "+color+" — foto real do catálogo da loja",null);
+    crossfade(card.querySelector(".card-media"),variant(p,color),p.name+" "+color+" — modelo demonstrativo",null);
     var cn=card.querySelector("[data-card-cname]");if(cn){cn.textContent=color;popEl(cn)}
     card.querySelectorAll("[data-card-color]").forEach(function(b){
       var on=b.getAttribute("data-card-color")===color;
@@ -1289,7 +1289,7 @@ $("#search").addEventListener("input",function(e){filterQ=norm(e.target.value.tr
 /* ===== hero: cor da polo em tempo real ===== */
 function setHeroColor(color,fromCard){
   var p=prod("polo-luxo");
-  crossfade($("#heroMedia"),variant(p,color),"Polo Luxo "+color+" — foto real do catálogo da loja",hexOf(p,color));
+  crossfade($("#heroMedia"),variant(p,color),"Polo Elegance "+color+" — modelo demonstrativo",hexOf(p,color));
   $("#heroColorName").textContent=color;popEl($("#heroColorName"));
   document.querySelectorAll("#heroSwatches [data-hero-color]").forEach(function(b){
     var on=b.getAttribute("data-hero-color")===color;
@@ -1301,7 +1301,7 @@ function renderHeroSwatches(){
   var p=prod("polo-luxo");
   $("#heroSwatches").innerHTML=p.colors.map(function(c){
     var on=cardColor["polo-luxo"]===c[0];
-    return '<button class="swatch big'+(on?" on":"")+'" data-hero-color="'+esc(c[0])+'" aria-label="Ver Polo Luxo na cor '+esc(c[0])+'" aria-pressed="'+on+'" title="'+esc(c[0])+'"><i style="background:'+c[1]+'"></i></button>';
+    return '<button class="swatch big'+(on?" on":"")+'" data-hero-color="'+esc(c[0])+'" aria-label="Ver Polo Elegance na cor '+esc(c[0])+'" aria-pressed="'+on+'" title="'+esc(c[0])+'"><i style="background:'+c[1]+'"></i></button>';
   }).join("");
   document.querySelectorAll("#heroSwatches [data-hero-color]").forEach(function(b){
     b.addEventListener("click",function(){setHeroColor(b.getAttribute("data-hero-color"))});
