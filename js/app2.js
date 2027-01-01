@@ -229,7 +229,7 @@ function suggestedResaleAvg(t){
 }
 function buildMessage(t){
   var lines=[];
-  lines.push("Olá, Laércio Moda Atacado! Quero fazer um pedido no atacado:");
+  lines.push("Olá, Atacado Nexo! Quero fazer um pedido no atacado:");
   lines.push("");
   var groups=bagGroups();
   Object.keys(groups).forEach(function(pid){
@@ -303,7 +303,7 @@ function renderDrawer(){
     +'<p class="lock-msg '+(done?"good":"bad")+'">'+(done?"✓ Mínimo de 10 peças fechado — pedido pronto pra enviar.":t.qty===0?"Adicione peças no catálogo pra montar o pedido.":"Faltam "+(MIN-t.qty)+" peças pro mínimo de 10. Continue montando a grade — pode misturar modelos.")+'</p>'
     +'<div class="foot-btns">'
     +'<button class="btn-copy" id="copyBtn" '+(done?"":"disabled")+'>Copiar mensagem do pedido</button>'
-    +'<button class="btn-wa" id="waBtn" '+(done?"":"disabled")+'>Enviar no WhatsApp (número a confirmar na implantação)</button>'
+    +'<button class="btn-wa" id="waBtn" '+(done?"":"disabled")+'>Enviar pedido no WhatsApp (demo)</button>'
     +'</div>';
   document.querySelectorAll("[data-bag-step]").forEach(function(btn){
     btn.addEventListener("click",function(){
@@ -348,7 +348,7 @@ function renderDrawer(){
   });
   var wb=$("#waBtn");
   if(wb&&done)wb.addEventListener("click",function(){
-    toast("Prévia: o número de WhatsApp será confirmado na implantação");
+    toast("Modelo demonstrativo: aqui o pedido vai para o WhatsApp da sua loja");
   });
 }
 function fallbackCopy(text,ok){

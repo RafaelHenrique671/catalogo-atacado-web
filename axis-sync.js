@@ -41,6 +41,7 @@
         lp.price = effPrice(dp);
         lp.oldPrice = (dp.promo_price && Number(dp.promo_price) < Number(dp.price)) ? Number(dp.price) : null;
         lp.hidden = dp.active === false;
+        if(dp.name) lp.name = dp.name;
         if(dp.description) lp.desc = dp.description;
         if(dp.image_url && Array.isArray(lp.colors) && lp.colors[0] && dp.image_url.indexOf("http") === 0 && dp.image_url.indexOf(location.origin) === -1){
           lp.colors[0][2] = dp.image_url;
@@ -59,6 +60,7 @@
         if(!dp) return;
         it.price = effPrice(dp);
         it.active = dp.active !== false;
+        if(dp.name) it.name = dp.name;
         if(dp.description) it.desc = dp.description;
         if(dp.image_url && dp.image_url.indexOf("http") === 0) it.img = dp.image_url;
       });
@@ -84,7 +86,8 @@
             it.price = np;
             it.oldPrice = (dp.promo_price && Number(dp.promo_price) < Number(dp.price)) ? Number(dp.price) : undefined;
             it.active = dp.active !== false;
-            if(dp.description) it.desc = dp.description;
+            if(dp.name) it.name = dp.name;
+        if(dp.description) it.desc = dp.description;
             if(window.ITEMS && window.ITEMS[it.id]) window.ITEMS[it.id] = it;
           });
         });

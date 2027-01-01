@@ -1,4 +1,4 @@
-# Laércio Moda Atacado — Catálogo digital
+# Atacado Nexo — Catálogo digital
 
 Catálogo web mobile-first para atacado de roupas: vitrine de produtos com variações de cor, montagem de pedido respeitando quantidade mínima e envio do pedido pronto.
 

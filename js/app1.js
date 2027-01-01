@@ -4,10 +4,10 @@ var PRODUCTS=[
   "id": "polo-luxo",
   "cat": "polos",
   "catLabel": "Polos",
-  "name": "Polo Luxo",
-  "price": 55.0,
+  "name": "Polo Elegance",
+  "price": 69.90,
   "def": "Marinho",
-  "desc": "Polo de presença pra vitrine, com cores e modelos variados no catálogo da loja. Toque na cor e confira a foto real da peça.",
+  "desc": "Polo de presença para vitrine, com cores selecionadas e modelagem refinada. (Item demonstrativo)",
   "kw": "polo luxo premium",
   "colors": [
    [
@@ -58,10 +58,10 @@ var PRODUCTS=[
   "id": "polo-basica",
   "cat": "polos",
   "catLabel": "Polos",
-  "name": "Polo Básica",
-  "price": 26.0,
+  "name": "Polo Essencial",
+  "price": 32.90,
   "def": "Verde",
-  "desc": "A polo de giro da loja: preço de entrada, cores comerciais e grade pra montar o pedido sem travar no mínimo.",
+  "desc": "Modelo versátil de alto giro, em cores neutras e vibrantes. (Item demonstrativo)",
   "kw": "polo basica",
   "colors": [
    [
@@ -102,10 +102,10 @@ var PRODUCTS=[
   "id": "polo-tecnologia",
   "cat": "polos",
   "catLabel": "Polos",
-  "name": "Polo Tecnologia",
-  "price": 65.0,
+  "name": "Polo Tech Fit",
+  "price": 79.90,
   "def": "Cinza Escuro",
-  "desc": "Polo com visual tecnológico e fechamento diferenciado. Confira a cor na foto real antes de lançar a grade.",
+  "desc": "Polo com visual tecnológico, tecido respirável e fechamento moderno. (Item demonstrativo)",
   "kw": "polo tecnologia ziper",
   "colors": [
    [
@@ -146,10 +146,10 @@ var PRODUCTS=[
   "id": "polo-texturizada",
   "cat": "polos",
   "catLabel": "Polos",
-  "name": "Polo Texturizada",
-  "price": 42.0,
+  "name": "Polo Trama Urban",
+  "price": 49.90,
   "def": "Bege",
-  "desc": "Textura aparente e caimento arrumado pra cliente que procura polo fora do básico.",
+  "desc": "Textura aparente e caimento alinhado para vitrine casual. (Item demonstrativo)",
   "kw": "polo texturizada textura",
   "colors": [
    [
@@ -185,10 +185,10 @@ var PRODUCTS=[
   "id": "camisa-polo-trico",
   "cat": "polos",
   "catLabel": "Polos",
-  "name": "Camisa Polo Tricô",
-  "price": 40.0,
+  "name": "Polo Malha Tricô",
+  "price": 54.90,
   "def": "Branco",
-  "desc": "Polo em tricô, com textura e listras em parte dos modelos fotografados pela loja.",
+  "desc": "Modelagem em tricô leve com acabamento trabalhado. (Item demonstrativo)",
   "kw": "polo trico listrada",
   "colors": [
    [
@@ -224,10 +224,10 @@ var PRODUCTS=[
   "id": "camisa-algodao-30-1",
   "cat": "camisetas",
   "catLabel": "Camisetas",
-  "name": "Camisa Algodão 30.1",
-  "price": 18.0,
+  "name": "Camiseta Básica Pima",
+  "price": 24.90,
   "def": "Bege",
-  "desc": "Camiseta algodão 30.1, o preço de entrada do catálogo pra compor grade e fechar o mínimo misturando modelos.",
+  "desc": "Camiseta leve de entrada em algodão selecionado. (Item demonstrativo)",
   "kw": "camiseta algodao 30.1 basica",
   "colors": [
    [
@@ -268,10 +268,10 @@ var PRODUCTS=[
   "id": "peruana-40-1",
   "cat": "camisetas",
   "catLabel": "Camisetas",
-  "name": "Peruana 40.1",
-  "price": 36.0,
+  "name": "Camiseta Fio Noble",
+  "price": 48.90,
   "def": "Vermelho",
-  "desc": "Camiseta fio 40.1 com acabamento premium nas fotos da loja e cores de giro rápido.",
+  "desc": "Acabamento premium em fio longo de toque macio. (Item demonstrativo)",
   "kw": "peruana 40.1 camiseta",
   "colors": [
    [
@@ -307,10 +307,10 @@ var PRODUCTS=[
   "id": "camisa-texturizada",
   "cat": "camisetas",
   "catLabel": "Camisetas",
-  "name": "Camisa Texturizada",
-  "price": 30.0,
+  "name": "Camiseta Relevo Soft",
+  "price": 37.90,
   "def": "Azul Claro",
-  "desc": "Camiseta texturizada em cores lisas, fotografada peça a peça no catálogo da loja.",
+  "desc": "Camiseta texturizada em cores lisas para composição urbana. (Item demonstrativo)",
   "kw": "camiseta texturizada lisa",
   "colors": [
    [
@@ -351,10 +351,10 @@ var PRODUCTS=[
   "id": "oversized-30-1-premium",
   "cat": "camisetas",
   "catLabel": "Camisetas",
-  "name": "Oversized 30.1 Premium",
-  "price": 33.0,
+  "name": "Tee Street Oversized",
+  "price": 44.90,
   "def": "Branco",
-  "desc": "Modelagem oversized 30.1 premium com estampas variadas — confirme a estampa disponível ao fechar o pedido.",
+  "desc": "Modelagem ampla oversized com estampas exclusivas de vitrine. (Item demonstrativo)",
   "kw": "oversized estampada 30.1",
   "colors": [
    [
@@ -395,10 +395,10 @@ var PRODUCTS=[
   "id": "camisa-jersey",
   "cat": "camisetas",
   "catLabel": "Camisetas",
-  "name": "Camisa Jersey",
-  "price": 52.0,
+  "name": "Camisa Vibe Jersey",
+  "price": 64.90,
   "def": "Verde",
-  "desc": "Camisa jersey com estampas variadas nas fotos da loja. Escolha a cor e confirme o modelo disponível.",
+  "desc": "Estilo esportivo urbano com recortes e cores variadas. (Item demonstrativo)",
   "kw": "jersey estampada",
   "colors": [
    [
@@ -439,10 +439,10 @@ var PRODUCTS=[
   "id": "conjunto-dri-fit",
   "cat": "dri-fit",
   "catLabel": "Dri Fit & Conjuntos",
-  "name": "Conjunto Dri Fit",
-  "price": 38.0,
+  "name": "Conjunto Move Sport",
+  "price": 52.90,
   "def": "Azul Claro",
-  "desc": "Conjunto camisa + short em tecido dri fit, fotografado nas cores reais do catálogo.",
+  "desc": "Conjunto camisa + short em tecido leve e respirável. (Item demonstrativo)",
   "kw": "conjunto dry fit treino",
   "colors": [
    [
@@ -488,10 +488,10 @@ var PRODUCTS=[
   "id": "camisa-longa-dri-fit",
   "cat": "dri-fit",
   "catLabel": "Dri Fit & Conjuntos",
-  "name": "Camisa Longa Dri Fit",
-  "price": 45.0,
+  "name": "Manga Longa Active",
+  "price": 56.90,
   "def": "Bege",
-  "desc": "Camisa de manga longa dri fit pra treino e dia a dia, nas cores fotografadas pela loja.",
+  "desc": "Manga longa em tecido leve para treino e uso diário. (Item demonstrativo)",
   "kw": "manga longa dry fit treino",
   "colors": [
    [
@@ -527,10 +527,10 @@ var PRODUCTS=[
   "id": "short-dri-fit",
   "cat": "dri-fit",
   "catLabel": "Dri Fit & Conjuntos",
-  "name": "Short Dri Fit",
-  "price": 39.0,
+  "name": "Short Runner Leve",
+  "price": 46.90,
   "def": "Branco",
-  "desc": "Short dri fit leve pra treino, com listras laterais nos modelos fotografados.",
+  "desc": "Short esportivo com recorte anatômico para treino. (Item demonstrativo)",
   "kw": "short dry fit treino",
   "colors": [
    [
@@ -571,10 +571,10 @@ var PRODUCTS=[
   "id": "tailandesa-time",
   "cat": "times",
   "catLabel": "Times",
-  "name": "Tailandesa Time",
-  "price": 65.0,
+  "name": "Camisa Retrô Sport",
+  "price": 78.90,
   "def": "Branco",
-  "desc": "Camisa tailandesa de time em modelos variados — escolha a cor e confirme o modelo disponível com a loja.",
+  "desc": "Modelagem esportiva inspirada em clássicos internacionais. (Item demonstrativo)",
   "kw": "tailandesa time futebol camisa",
   "colors": [
    [
@@ -615,10 +615,10 @@ var PRODUCTS=[
   "id": "calca-jeans",
   "cat": "calcas",
   "catLabel": "Calças",
-  "name": "Calça Jeans",
-  "price": 42.0,
+  "name": "Calça Denim Essencial",
+  "price": 59.90,
   "def": "Grafite",
-  "desc": "Calça jeans básica em lavagens comerciais, do grafite ao azul. Grade numérica pra não perder venda.",
+  "desc": "Calça jeans de corte reto em lavagens comerciais. (Item demonstrativo)",
   "kw": "calca jeans basica",
   "colors": [
    [
@@ -655,10 +655,10 @@ var PRODUCTS=[
   "id": "calca-premium",
   "cat": "calcas",
   "catLabel": "Calças",
-  "name": "Calça Premium",
-  "price": 75.0,
+  "name": "Calça Denim Signature",
+  "price": 94.90,
   "def": "Grafite",
-  "desc": "Jeans premium fotografado pela loja em lavagens escuras e médias.",
+  "desc": "Lavagem especial e acabamento premium de vitrine. (Item demonstrativo)",
   "kw": "calca jeans premium",
   "colors": [
    [
@@ -690,10 +690,10 @@ var PRODUCTS=[
   "id": "calca-jogador",
   "cat": "calcas",
   "catLabel": "Calças",
-  "name": "Calça Jogador",
-  "price": 70.0,
+  "name": "Calça Slim Tapered",
+  "price": 89.90,
   "def": "Preto",
-  "desc": "Modelagem jogador, mais ajustada, em lavagens do preto ao cinza.",
+  "desc": "Modelagem ajustada moderna com elasticidade. (Item demonstrativo)",
   "kw": "calca jogador skinny jeans",
   "colors": [
    [
@@ -730,10 +730,10 @@ var PRODUCTS=[
   "id": "calca-sport-fino",
   "cat": "calcas",
   "catLabel": "Calças",
-  "name": "Calça Sport Fino",
-  "price": 55.0,
+  "name": "Calça Smart Chino",
+  "price": 69.90,
   "def": "Preto",
-  "desc": "Sport fino de caimento arrumado, fotografado no corpo e dobrado nas cores da loja.",
+  "desc": "Caimento social-casual versátil para o dia a dia. (Item demonstrativo)",
   "kw": "calca sport fino social sarja",
   "colors": [
    [
@@ -775,10 +775,10 @@ var PRODUCTS=[
   "id": "bermuda-brim",
   "cat": "bermudas",
   "catLabel": "Bermudas & Shorts",
-  "name": "Bermuda Brim",
-  "price": 38.0,
+  "name": "Bermuda Chino Casual",
+  "price": 49.90,
   "def": "Terracota",
-  "desc": "Bermuda em brim com cores terrosas e neutras, fotografada em composição pela loja.",
+  "desc": "Bermuda em brim com paleta terrosa e neutra. (Item demonstrativo)",
   "kw": "bermuda brim sarja",
   "colors": [
    [
@@ -814,10 +814,10 @@ var PRODUCTS=[
   "id": "bermuda-cargo",
   "cat": "bermudas",
   "catLabel": "Bermudas & Shorts",
-  "name": "Bermuda Cargo",
-  "price": 60.0,
+  "name": "Bermuda Utility Cargo",
+  "price": 74.90,
   "def": "Caqui",
-  "desc": "Bermuda cargo com bolsos laterais, em cores neutras de giro fácil.",
+  "desc": "Modelagem cargo com bolsos laterais estruturados. (Item demonstrativo)",
   "kw": "bermuda cargo bolso",
   "colors": [
    [
@@ -848,10 +848,10 @@ var PRODUCTS=[
   "id": "bermuda-jeans",
   "cat": "bermudas",
   "catLabel": "Bermudas & Shorts",
-  "name": "Bermuda Jeans",
-  "price": 37.0,
+  "name": "Bermuda Denim Classic",
+  "price": 47.90,
   "def": "Azul Claro",
-  "desc": "Bermuda jeans em lavagens do azul claro ao preto, fotografada pela loja.",
+  "desc": "Bermuda jeans em lavagens claras, médias e escuras. (Item demonstrativo)",
   "kw": "bermuda jeans",
   "colors": [
    [
@@ -887,10 +887,10 @@ var PRODUCTS=[
   "id": "short-sarja",
   "cat": "bermudas",
   "catLabel": "Bermudas & Shorts",
-  "name": "Short Sarja",
-  "price": 37.0,
+  "name": "Short Alfaiataria Casual",
+  "price": 48.90,
   "def": "Marinho",
-  "desc": "Short em sarja de estilo casual, nas cores fotografadas no catálogo.",
+  "desc": "Short em sarja encorpada para visual alinhado. (Item demonstrativo)",
   "kw": "short sarja bermuda",
   "colors": [
    [
@@ -931,10 +931,10 @@ var PRODUCTS=[
   "id": "short-premium",
   "cat": "bermudas",
   "catLabel": "Bermudas & Shorts",
-  "name": "Short Premium",
-  "price": 39.0,
+  "name": "Short Beach Prime",
+  "price": 51.90,
   "def": "Branco",
-  "desc": "Short premium em cores vivas e neutras, fotografado peça a peça pela loja.",
+  "desc": "Short de secagem rápida em tons neutros e vivos. (Item demonstrativo)",
   "kw": "short premium",
   "colors": [
    [
@@ -979,10 +979,10 @@ var PRODUCTS=[
   "id": "bone",
   "cat": "bones",
   "catLabel": "Bonés",
-  "name": "Boné",
-  "price": 20.0,
+  "name": "Boné Aba Curva Basic",
+  "price": 27.90,
   "def": "Marinho",
-  "desc": "Boné de aba curva, item de balcão pra completar o pedido e girar no caixa.",
+  "desc": "Item complementar de balcão em cores neutras. (Item demonstrativo)",
   "kw": "bone aba curva",
   "colors": [
    [
@@ -1020,10 +1020,10 @@ var PRODUCTS=[
   "id": "bone-premium",
   "cat": "bones",
   "catLabel": "Bonés",
-  "name": "Boné Premium",
-  "price": 32.0,
+  "name": "Boné Six Panel Prime",
+  "price": 42.90,
   "def": "Preto",
-  "desc": "Boné premium fotografado em várias cores no catálogo da loja.",
+  "desc": "Boné estruturado com acabamento refinado. (Item demonstrativo)",
   "kw": "bone premium",
   "colors": [
    [
@@ -1066,10 +1066,10 @@ var PRODUCTS=[
   "id": "sueter",
   "cat": "inverno",
   "catLabel": "Inverno",
-  "name": "Suéter",
-  "price": 35.0,
+  "name": "Tricô Minimal",
+  "price": 46.90,
   "def": "Preto",
-  "desc": "Suéter de tricô em cores neutras e listras, pra grade de inverno da sua loja.",
+  "desc": "Suéter em malha de tricô para looks de meia-estação. (Item demonstrativo)",
   "kw": "sueter trico inverno manga longa",
   "colors": [
    [
